@@ -35,9 +35,9 @@
 		"@opennextjs/cloudflare": "^1.20.19",
 		"@t3-oss/env-nextjs": "^0.13.11",
 		"@tanstack/react-query": "^5.108.4",
-		"@trpc/client": "^11.32.0",
+		"@trpc/client": "^11.36.3",
 		"@trpc/react-query": "^11.28.5",
-		"@trpc/server": "^11.32.0",
+		"@trpc/server": "^11.36.3",
 		"drizzle-orm": "^0.45.4",
 		"next": "^15.5.29",
 		"react": "^19.3.1",
@@ -56,12 +56,12 @@
 		"dotenv-cli": "^8.0.0",
 		"drizzle-kit": "^0.31.11",
 		"opennextjs-cloudflare": "^1.0.0",
-		"oxfmt": "^0.80.0",
-		"oxlint": "^1.95.0",
+		"oxfmt": "^0.81.0",
+		"oxlint": "^1.96.0",
 		"postcss": "^8.5.34",
 		"tailwindcss": "^4.3.5",
 		"typescript": "^5.8.2",
-		"wrangler": "^4.168.0"
+		"wrangler": "^4.171.0"
 	},
 	"packageManager": "pnpm@10.32.1",
 	"ct3aMetadata": {
